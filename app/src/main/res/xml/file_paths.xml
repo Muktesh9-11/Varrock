@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Share files from external storage -->
+    <external-path name="external_storage" path="." />
+
+    <!-- Share files from Downloads directory -->
+    <external-path name="downloads" path="Download/" />
+
+    <!-- Share files from app-specific external storage -->
+    <external-files-path name="external_files" path="." />
+
+    <!-- Share files from cache directory -->
+    <cache-path name="cache" path="." />
+
+    <!-- Share files from external cache -->
+    <external-cache-path name="external_cache" path="." />
+
+    <!-- Share files from internal storage -->
+    <files-path name="files" path="." />
+</paths>
