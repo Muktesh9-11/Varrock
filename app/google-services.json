@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250665819720",
+    "project_id": "varrock-travel",
+    "storage_bucket": "varrock-travel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250665819720:android:60d50d1abd82465de3c27d",
+        "android_client_info": {
+          "package_name": "com.example.miniproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXqmo0-mrkvdc50U-u9jD8nQVT0AMdwGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

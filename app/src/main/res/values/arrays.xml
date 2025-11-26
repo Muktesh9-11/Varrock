@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Train Classes -->
+    <string-array name="train_classes">
+        <item>Sleeper</item>
+        <item>Third AC</item>
+        <item>Second AC</item>
+        <item>First AC</item>
+        <item>Chair Car</item>
+        <item>Executive Class</item>
+    </string-array>
+
+    <!-- Passengers Count -->
+    <string-array name="passengers">
+        <item>1 Passenger</item>
+        <item>2 Passengers</item>
+        <item>3 Passengers</item>
+        <item>4 Passengers</item>
+        <item>5 Passengers</item>
+        <item>6 Passengers</item>
+        <item>7 Passengers</item>
+        <item>8 Passengers</item>
+    </string-array>
+
+    <!-- Bus Types -->
+    <string-array name="bus_types">
+        <item>AC Sleeper</item>
+        <item>Non-AC Sleeper</item>
+        <item>AC Seater</item>
+        <item>Non-AC Seater</item>
+        <item>Volvo Multi-Axle</item>
+        <item>Mercedes Benz</item>
+        <item>Luxury Coach</item>
+    </string-array>
+
+    <!-- Package Types -->
+    <string-array name="package_types">
+        <item>Family Package</item>
+        <item>Honeymoon Package</item>
+        <item>Adventure Package</item>
+        <item>Luxury Package</item>
+        <item>Budget Package</item>
+        <item>Group Package</item>
+        <item>Weekend Getaway</item>
+    </string-array>
+
+    <!-- Flight Classes -->
+    <string-array name="flight_classes">
+        <item>Economy</item>
+        <item>Premium Economy</item>
+        <item>Business Class</item>
+        <item>First Class</item>
+    </string-array>
+</resources>
